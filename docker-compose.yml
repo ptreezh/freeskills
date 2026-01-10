@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "8090:80"
+    volumes:
+      - .:/var/www/html
+      - ./logs:/var/www/html/logs
+      - ./data:/var/www/html/data
+      - ./cache:/var/www/html/cache
+    environment:
+      - APP_ENV=production
+    restart: unless-stopped
+
+  # Optional: Add a database if you decide to move from JSON storage
+  # db:
+  #   image: mysql:8.0
+  #   environment:
+  #     MYSQL_ROOT_PASSWORD: rootpassword
+  #     MYSQL_DATABASE: freeagentskills
+  #     MYSQL_USER: appuser
+  #     MYSQL_PASSWORD: apppassword
+  #   volumes:
+  #     - db_data:/var/lib/mysql
+  #   restart: unless-stopped
+
+volumes:
+  # db_data:
