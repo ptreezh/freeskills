@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SRW Call Record v1.0",
+  "type": "object",
+  "required": ["schema_version", "call_id", "timestamp", "platform", "skill", "input", "output", "prev_hash", "signature", "chain_valid"],
+  "properties": {
+    "schema_version": {"type": "string", "enum": ["1.0"]},
+    "call_id": {"type": "string", "format": "uuid"},
+    "timestamp": {"type": "string", "format": "date-time"},
+    "platform": {"type": "string", "enum": ["opencode", "claude-code", "cursor", "windsurf"]},
+    "caller": {
+      "type": "object",
+      "properties": {
+        "agent_id": {"type": "string"},
+        "skill_chain": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "skill": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {"type": "string"},
+        "path": {"type": "string"},
+        "version_hash": {"type": "string"}
+      }
+    },
+    "input": {
+      "type": "object",
+      "properties": {
+        "hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "compressed": {"type": "string"}
+      }
+    },
+    "output": {
+      "type": "object",
+      "properties": {
+        "hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "signature": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    },
+    "prev_hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "chain_valid": {"type": "boolean"},
+    "extensions": {"type": "object"}
+  }
+}
