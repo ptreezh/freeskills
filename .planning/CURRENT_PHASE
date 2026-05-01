@@ -1,0 +1,6 @@
+phase: 01-srw-core-runtime
+phase_number: 1
+status: completed
+completed_plans: 01,02,03
+next_phase: 02-opencode-adapter
+updated: 2026-05-01T11:10:00Z
