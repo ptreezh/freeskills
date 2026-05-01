@@ -1,0 +1,104 @@
+[
+    {
+        "message": "Manual test exception",
+        "code": "ERR-999",
+        "severity": "ERROR",
+        "type": "VALIDATION",
+        "timestamp": 1767606113,
+        "context": {
+            "timestamp": 1767606113,
+            "uri": "CLI",
+            "method": "CLI",
+            "ip": "127.0.0.1",
+            "user_id": null,
+            "user_agent": null,
+            "file": "D:\\freeagentskills\\test_error_integration.php",
+            "line": 25
+        }
+    },
+    {
+        "message": "Call to undefined method I18n::t()",
+        "code": "ERR-999",
+        "severity": "ERROR",
+        "type": "VALIDATION",
+        "timestamp": 1767606113,
+        "context": {
+            "timestamp": 1767606113,
+            "uri": "CLI",
+            "method": "CLI",
+            "ip": "127.0.0.1",
+            "user_id": null,
+            "user_agent": null,
+            "file": "D:\\freeagentskills\\includes\\error_formatter.php",
+            "line": 45
+        }
+    },
+    {
+        "message": "Uncaught Error: Call to undefined method I18n::t() in D:\\freeagentskills\\includes\\error_formatter.php:45\nStack trace:\n#0 D:\\freeagentskills\\includes\\error_handler.php(41): ErrorFormatter->format(Object(AppError))\n#1 D:\\freeagentskills\\includes\\error_handler_init.php(97): ErrorHandler->handle(Object(Error))\n#2 [internal function]: handleExceptionWithPage(Object(Error))\n#3 {main}\n  thrown",
+        "code": "ERR-999",
+        "severity": "ERROR",
+        "type": "VALIDATION",
+        "timestamp": 1767606113,
+        "context": {
+            "timestamp": 1767606113,
+            "uri": "CLI",
+            "method": "CLI",
+            "ip": "127.0.0.1",
+            "user_id": null,
+            "user_agent": null,
+            "file": "D:\\freeagentskills\\includes\\error_formatter.php",
+            "line": 45
+        }
+    },
+    {
+        "message": "Manual test exception",
+        "code": "ERR-999",
+        "severity": "ERROR",
+        "type": "VALIDATION",
+        "timestamp": 1767606124,
+        "context": {
+            "timestamp": 1767606124,
+            "uri": "CLI",
+            "method": "CLI",
+            "ip": "127.0.0.1",
+            "user_id": null,
+            "user_agent": null,
+            "file": "D:\\freeagentskills\\test_error_integration.php",
+            "line": 25
+        }
+    },
+    {
+        "message": "Call to undefined method I18n::t()",
+        "code": "ERR-999",
+        "severity": "ERROR",
+        "type": "VALIDATION",
+        "timestamp": 1767606124,
+        "context": {
+            "timestamp": 1767606124,
+            "uri": "CLI",
+            "method": "CLI",
+            "ip": "127.0.0.1",
+            "user_id": null,
+            "user_agent": null,
+            "file": "D:\\freeagentskills\\includes\\error_formatter.php",
+            "line": 45
+        }
+    },
+    {
+        "message": "Uncaught Error: Call to undefined method I18n::t() in D:\\freeagentskills\\includes\\error_formatter.php:45\nStack trace:\n#0 D:\\freeagentskills\\includes\\error_handler.php(41): ErrorFormatter->format(Object(AppError))\n#1 D:\\freeagentskills\\includes\\error_handler_init.php(97): ErrorHandler->handle(Object(Error))\n#2 [internal function]: handleExceptionWithPage(Object(Error))\n#3 {main}\n  thrown",
+        "code": "ERR-999",
+        "severity": "ERROR",
+        "type": "VALIDATION",
+        "timestamp": 1767606124,
+        "context": {
+            "timestamp": 1767606124,
+            "uri": "CLI",
+            "method": "CLI",
+            "ip": "127.0.0.1",
+            "user_id": null,
+            "user_agent": null,
+            "file": "D:\\freeagentskills\\includes\\error_formatter.php",
+            "line": 45
+        }
+    }
+]
