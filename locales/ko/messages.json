@@ -1,0 +1,360 @@
+{
+  "app": {
+    "name": "FreeAgentSkills.com",
+    "slogan": "AI 에이전트 스킬 발견 및 공유",
+    "description": "데이터베이스 없는 AI 스킬 디렉토리 플랫폼"
+  },
+  "navigation": {
+    "home": "홈",
+    "browse": "스킬 둘러보기",
+    "upload": "스킬 업로드",
+    "search": "검색",
+    "admin": "관리 패널"
+  },
+  "home": {
+    "hero_title": "AI 에이전트 스킬 발견 및 공유",
+    "hero_description": "FreeAgentSkills.com은 데이터베이스 없는 AI 스킬 디렉토리 플랫폼입니다",
+    "browse_skills": "스킬 둘러보기",
+    "upload_skill": "스킬 업로드",
+    "featured_skills": "추천 스킬",
+    "personalized_for_you": "맞춤형 추천",
+    "trust_badge": {
+      "title": "🛡️ 우리 스킬을 신뢰할 수 있는 이유",
+      "subtitle": "모든 스킬이 엄격하게 검증되어 안심하고 사용하실 수 있습니다",
+      "stats": {
+        "validated": "{{count}}개의 스킬이 검증됨",
+        "compliant": "100% agentskills.io 준수",
+        "secure": "100% 보안 검증 완료",
+        "usable": "100% Claude Code 사용 가능"
+      },
+      "process": {
+        "title": "6단계 검증 프로세스",
+        "step1": {
+          "title": "📥 저장소 복제",
+          "description": "소스 코드를 안전하게 복제하고 검증"
+        },
+        "step2": {
+          "title": "✅ 표준 준수 확인",
+          "description": "SKILL.md와 agentskills.io 표준 검증"
+        },
+        "step3": {
+          "title": "🔒 보안 감사",
+          "description": "취약점 탐지를 위한 심층 코드 스캔"
+        },
+        "step4": {
+          "title": "✔️ 기능성 확인",
+          "description": "완전성과 사용 가능성 검증"
+        },
+        "step5": {
+          "title": "📊 품질 점수",
+          "description": "엄격한 기준으로 각 스킬 평가（0-100）"
+        },
+        "step6": {
+          "title": "🚀 게시",
+          "description": "70점 이상의 스킬만 게시"
+        }
+      },
+      "security": {
+        "title": "🔒 보안 우선 접근",
+        "subtitle": "안전에는 절대 타협하지 않습니다",
+        "checks": [
+          "코드 인젝션 리스크에 대한 zero tolerance（eval, exec, system）",
+          "자동 취약점 스캔",
+          "특수 케이스에 대한 수동 보안 검토",
+          "게시된 스킬의 지속적 모니터링"
+        ]
+      },
+      "quality": {
+        "title": "💎 품질 중심",
+        "subtitle": "{{rejected}}개의 저품질 제출을 거부했습니다",
+        "metrics": [
+          "첫 번째 제출 통과율은 단 {{percentage}}%",
+          "평균 품질 점수：{{score}}/100",
+          "모든 스킬이 수동으로 검토됨",
+          "거짓 안심감：우리는 그렇게 하지 않습니다"
+        ]
+      },
+      "cta": {
+        "title": "안전하고 검증된 스킬을 사용할 준비가 되셨나요?",
+        "browse": "{{count}}+개의 검증된 스킬 둘러보기",
+        "learn_more": "우리의 프로세스에 대해 자세히 보기"
+      }
+    },
+    "features": {
+      "title": "플랫폼 기능",
+      "standard_validation": {
+        "title": "✅ 표준 검증",
+        "description": "스킬이 agentskills.io 표준을 준수하는지 자동 검증"
+      },
+      "security_scan": {
+        "title": "🔒 보안 스캔",
+        "description": "악성 코드를 탐지하고 안전한 사용을 보장"
+      },
+      "smart_classification": {
+        "title": "🏷️ 스마트 분류",
+        "description": "분야, 산업, 직업 등 자동 분류"
+      },
+      "leaderboard": {
+        "title": "🏆 리더보드",
+        "description": "동일 카테고리에서 가장 인기 있는 스킬 발견"
+      },
+      "new_skills": {
+        "title": "🆕 새로운 스킬 - 우선 순위 랭킹",
+        "subtitle": "최근 업로드된 스킬, 처음 14일간 우선 순위 랭킹",
+        "days_left": "우선 기간 남음",
+        "ranking_score": "랭킹 점수",
+        "no_new_skills": "현재 새로운 스킬이 없습니다. 첫 번째로 업로드해보세요!"
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© 2025 FreeAgentSkills.com. 데이터베이스 없는 AI 스킬 디렉토리 플랫폼."
+  },
+  "upload": {
+    "title": "AI 스킬 업로드",
+    "skill_name": "스킬 이름",
+    "skill_name_placeholder": "스킬 이름 입력",
+    "skill_description": "스킬 설명",
+    "skill_description_placeholder": "스킬의 기능을 설명하세요",
+    "version": "버전",
+    "version_placeholder": "1.0.0",
+    "upload_file": "ZIP 파일 업로드 (최대 50MB)",
+    "file_info": "완전한 스킬 코드가 포함된 ZIP 파일을 업로드하세요. 파일에는 README.md, config.json, 메인 프로그램 파일이 포함되어야 합니다",
+    "upload_button": "스킬 업로드",
+    "uploading": "스킬 업로드 및 검증 중...",
+    "success": "업로드 성공!",
+    "skill_id": "스킬 ID",
+    "message": "스킬이 성공적으로 업로드되었습니다. 검토 대기 중입니다",
+    "security_issues": "보안 스캔에서 다음 문제가 발견되었습니다",
+    "error": "업로드 실패",
+    "details": "상세 정보",
+    "file_size_error": "파일 크기는 50MB를 초과할 수 없습니다",
+    "file_type_error": "ZIP 형식 파일만 지원됩니다",
+    "upload_error": "파일 업로드 실패"
+  },
+  "browse": {
+    "title": "AI 스킬 둘러보기",
+    "filter": {
+      "all_categories": "모든 카테고리",
+      "by_rating": "평점순",
+      "by_downloads": "다운로드순",
+      "by_newest": "최신순",
+      "by_name": "이름순",
+      "search_placeholder": "스킬 검색..."
+    },
+    "skills_found": "{{count}}개의 스킬을 찾았습니다",
+    "no_skills": "조건에 일치하는 스킬을 찾을 수 없습니다",
+    "download_count": "다운로드",
+    "rating": "평점",
+    "security_score": "보안 점수",
+    "upload_date": "업로드 날짜",
+    "view_details": "상세 보기",
+    "download": "다운로드",
+    "standard_compliant": "✅ 표준 준수"
+  },
+  "skill": {
+    "title": "스킬 상세정보",
+    "not_found": "스킬을 찾을 수 없습니다",
+    "not_found_message": "죄송합니다. 찾으시는 스킬이 존재하지 않거나 삭제되었습니다",
+    "back_to_list": "스킬 목록으로 돌아가기",
+    "author": "작성자",
+    "version": "버전",
+    "uploaded": "업로드 날짜",
+    "compliant": "✅ 표준 준수",
+    "not_compliant": "❌ 미준수",
+    "security_score": "🔒 보안 점수",
+    "status": "📋 상태",
+    "status_verified": "검증됨",
+    "status_pending": "대기 중",
+    "status_rejected": "거부됨",
+    "description": "스킬 설명",
+    "category_tags": "카테고리 태그",
+    "interaction": {
+      "title": "상호작용",
+      "like": "♡ 좋아요",
+      "liked": "❤️ 좋아요 함",
+      "favorite": "☆ 즐겨찾기",
+      "favorited": "⭐ 즐겨찾기됨",
+      "share": "📤 공유",
+      "rating": "평점",
+      "rating_count": "개의 평점"
+    },
+    "download": {
+      "title": "다운로드",
+      "button": "스킬 패키지 다운로드",
+      "file_size": "KB",
+      "warning": "다운로드 후 안전한 환경에서 사용하세요"
+    },
+    "files": {
+      "title": "파일 목록",
+      "unable_to_load": "파일 목록을 로드할 수 없습니다"
+    }
+  },
+  "search": {
+    "title": "AI 스킬 검색",
+    "placeholder": "스킬 이름, 설명 또는 태그 검색...",
+    "results_count": "\"{{query}}\" 검색 결과: {{count}}개",
+    "no_results": "일치하는 결과를 찾을 수 없습니다",
+    "enter_keyword": "검색 키워드를 입력하세요"
+  },
+  "admin": {
+    "title": "스킬 검토 관리",
+    "pending_skills": "대기 중인 스킬",
+    "no_pending": "검토 대기 중인 스킬이 없습니다",
+    "pending_count": "대기 중인 스킬 수",
+    "approve": "승인",
+    "reject": "거부",
+    "confirm_approve": "이 스킬을 승인하시겠습니까?",
+    "confirm_reject": "이 스킬을 거부하시겠습니까?",
+    "approved": "스킬 {{skill_id}}을(를) 승인했습니다",
+    "rejected": "스킬 {{skill_id}}을(를) 거부했습니다",
+    "security_scan_results": "보안 스캔 결과",
+    "validation_errors": "검증 오류",
+    "error": "검증 실패"
+  },
+  "rating": {
+    "success": "평점이 등록되었습니다!",
+    "operation_failed": "작업이 실패했습니다. 나중에 다시 시도하세요",
+    "link_copied": "링크가 클립보드에 복사되었습니다!"
+  },
+  "comments": {
+    "title": "댓글",
+    "placeholder": "여기에 댓글을 작성하세요...",
+    "submit": "댓글 제출",
+    "submitting": "제출 중...",
+    "edit": "편집",
+    "delete": "삭제",
+    "save": "저장",
+    "saving": "저장 중...",
+    "cancel": "취소",
+    "login_required": "댓글을 작성하려면 로그인해야 합니다",
+    "login_to_comment": "댓글을 작성하려면 로그인",
+    "no_comments": "아직 댓글이 없습니다. 첫 번째 댓글을 작성하세요!",
+    "load_more": "더 많은 댓글 로드",
+    "edited": "편집됨",
+    "confirm_delete": "이 댓글을 삭제하시겠습니까?",
+    "error": "오류가 발생했습니다. 다시 시도하세요.",
+    "too_short": "댓글은 5자 이상이어야 합니다",
+    "too_long": "댓글은 1000자 이하여야 합니다"
+  },
+  "profile": {
+    "title": "사용자 프로필",
+    "not_found": "사용자를 찾을 수 없습니다",
+    "not_found_message": "죄송합니다. 찾으시는 사용자가 존재하지 않습니다",
+    "joined": "가입일",
+    "skills_uploaded": "업로드한 스킬",
+    "total_downloads": "총 다운로드 수",
+    "total_likes": "총 좋아요 수",
+    "points": "포인트",
+    "skills": {
+      "title": "업로드한 스킬",
+      "no_skills": "이 사용자는 아직 스킬을 업로드하지 않았습니다"
+    },
+    "activity": {
+      "title": "최근 활동",
+      "no_activity": "최근 활동 없음"
+    },
+    "badges": {
+      "title": "배지",
+      "early_adopter": "초기 도입자",
+      "top_contributor": "톱 기여자",
+      "verified_developer": "검증된 개발자"
+    }
+  },
+  "settings": {
+    "title": "계정 설정",
+    "profile_settings": "프로필 설정",
+    "basic_info": "기본 정보",
+    "name": "이름",
+    "bio": "자기소개",
+    "bio_placeholder": "자신에 대해 알려주세요...",
+    "avatar": "아바타",
+    "upload_avatar": "아바타 업로드",
+    "remove_avatar": "아바타 제거",
+    "social_links": "소셜 링크",
+    "website": "웹사이트",
+    "github": "GitHub",
+    "twitter": "Twitter",
+    "linkedin": "LinkedIn",
+    "tags": "태그",
+    "tags_placeholder": "쉼표로 구분된 태그 입력",
+    "privacy": "개인정보 설정",
+    "show_email": "이메일 표시",
+    "show_profile": "공개 프로필",
+    "save": "변경사항 저장",
+    "saving": "저장 중...",
+    "success": "설정이 저장되었습니다",
+    "error": "설정 저장 실패"
+  },
+  "error": {
+    "code": "오류 코드",
+    "what_to_do": "대처 방법",
+    "retry": "다시 시도",
+    "go_home": "홈으로",
+    "go_back": "뒤로",
+    "technical_details": "기술적 세부정보 (관리자 전용)",
+    "file": "파일",
+    "line": "줄",
+    "stack_trace": "스택 추적",
+    "type": "오류 유형",
+    "context": "컨텍스트",
+    "need_help": "도움이 필요하신가요?",
+    "check_status": "서비스 상태 확인",
+    "contact_support": "지원팀 문의",
+    "generic": {
+      "title": "문제가 발생했습니다",
+      "message": "예기치 않은 오류가 발생했습니다. 다시 시도하세요.",
+      "suggestion": "문제가 지속되면 지원팀에 문의하세요."
+    },
+    "ERR-001": {
+      "title": "잘못된 입력",
+      "message": "제공된 정보가 유효하지 않습니다.",
+      "suggestion": "입력 내용을 확인하고 다시 시도하세요."
+    },
+    "ERR-002": {
+      "title": "파일을 찾을 수 없음",
+      "message": "요청한 파일을 찾을 수 없습니다.",
+      "suggestion": "파일 경로를 확인하고 다시 시도하세요."
+    },
+    "ERR-003": {
+      "title": "데이터베이스 오류",
+      "message": "요청 처리 중 데이터베이스 오류가 발생했습니다.",
+      "suggestion": "나중에 다시 시도하세요. 문제가 지속되면 지원팀에 문의하세요."
+    },
+    "ERR-004": {
+      "title": "네트워크 오류",
+      "message": "서버에 연결할 수 없습니다.",
+      "suggestion": "인터넷 연결을 확인하고 다시 시도하세요."
+    },
+    "ERR-005": {
+      "title": "인증 실패",
+      "message": "잘못된 사용자 이름 또는 비밀번호입니다.",
+      "suggestion": "자격증명을 확인하고 다시 시도하세요."
+    },
+    "ERR-006": {
+      "title": "권한 거부",
+      "message": "이 리소스에 액세스할 권한이 없습니다.",
+      "suggestion": "오류라고 생각되면 관리자에게 문의하세요."
+    },
+    "ERR-007": {
+      "title": "속도 제한 초과",
+      "message": "너무 많은 요청을 보냈습니다. 다시 시도하기 전에 잠시 기다리세요.",
+      "suggestion": "몇 분 기다린 후 다시 요청하세요."
+    },
+    "ERR-008": {
+      "title": "서비스를 사용할 수 없음",
+      "message": "서비스를 일시적으로 사용할 수 없습니다.",
+      "suggestion": "나중에 다시 시도하세요. 문제를 수정하고 있습니다."
+    },
+    "ERR-009": {
+      "title": "잘못된 구성",
+      "message": "애플리케이션 구성이 유효하지 않습니다.",
+      "suggestion": "시스템 관리자에게 문의하세요."
+    },
+    "ERR-010": {
+      "title": "업로드 실패",
+      "message": "오류로 인해 파일 업로드에 실패했습니다.",
+      "suggestion": "파일 형식과 크기를 확인하고 다시 시도하세요."
+    }
+  }
+}

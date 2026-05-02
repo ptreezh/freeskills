@@ -1,0 +1,360 @@
+{
+  "app": {
+    "name": "FreeAgentSkills.com",
+    "slogan": "AIエージェントスキルを発見・共有",
+    "description": "データベース不要のAIスキルディレクトリプラットフォーム"
+  },
+  "navigation": {
+    "home": "ホーム",
+    "browse": "スキルを閲覧",
+    "upload": "スキルをアップロード",
+    "search": "検索",
+    "admin": "管理パネル"
+  },
+  "home": {
+    "hero_title": "AIエージェントスキルを発見・共有",
+    "hero_description": "FreeAgentSkills.comはデータベース不要のAIスキルディレクトリプラットフォームです",
+    "browse_skills": "スキルを閲覧",
+    "upload_skill": "スキルをアップロード",
+    "featured_skills": "おすすめスキル",
+    "personalized_for_you": "あなたへのおすすめ",
+    "trust_badge": {
+      "title": "🛡️ 私たちのスキルを信頼する理由",
+      "subtitle": "すべてのスキルは厳格に検証されているため、安心して使用できます",
+      "stats": {
+        "validated": "{{count}}個のスキルが検証済み",
+        "compliant": "100% agentskills.io 準拠",
+        "secure": "100% セキュリティ検証済み",
+        "usable": "100% Claude Code 利用可能"
+      },
+      "process": {
+        "title": "6段階の検証プロセス",
+        "step1": {
+          "title": "📥 リポジトリのクローン",
+          "description": "ソースコードを安全にクローンして検証"
+        },
+        "step2": {
+          "title": "✅ 標準準拠チェック",
+          "description": "SKILL.mdとagentskills.io標準を検証"
+        },
+        "step3": {
+          "title": "🔒 セキュリティ監査",
+          "description": "脆弱性を検出するための深層コードスキャン"
+        },
+        "step4": {
+          "title": "✔️ 機能性チェック",
+          "description": "完全性と可用性を検証"
+        },
+        "step5": {
+          "title": "📊 品質スコア",
+          "description": "厳格な基準で各スキルを評価（0-100）"
+        },
+        "step6": {
+          "title": "🚀 公開",
+          "description": "70点以上のスキルのみ公開"
+        }
+      },
+      "security": {
+        "title": "🔒 セキュリティファーストアプローチ",
+        "subtitle": "安全性には絶対に妥協しません",
+        "checks": [
+          "コードインジェクションリスクに対するゼロトレラランス（eval、exec、system）",
+          "自動脆弱性スキャン",
+          "エッジケースに対する手動セキュリティレビュー",
+          "公開済みスキルの継続的モニタリング"
+        ]
+      },
+      "quality": {
+        "title": "💎 品質重視",
+        "subtitle": "{{rejected}}件の低品質提出を拒否しました",
+        "metrics": [
+          "初回提出の合格率は{{percentage}}%のみ",
+          "平均品質スコア：{{score}}/100",
+          "すべてのスキルが手動でレビュー済み",
+          "虚假の安心感：私たちはそれをやりません"
+        ]
+      },
+      "cta": {
+        "title": "安全で検証されたスキルを使う準備はできましたか？",
+        "browse": "{{count}}+個の検証済みスキルを閲覧",
+        "learn_more": "私たちのプロセスについて詳しく見る"
+      }
+    },
+    "features": {
+      "title": "プラットフォームの特徴",
+      "standard_validation": {
+        "title": "✅ 標準検証",
+        "description": "スキルがagentskills.io標準に準拠しているか自動検証"
+      },
+      "security_scan": {
+        "title": "🔒 セキュリティスキャン",
+        "description": "悪意のあるコードを検出し、安全な使用を保証"
+      },
+      "smart_classification": {
+        "title": "🏷️ スマート分類",
+        "description": "分野、業界、職種などで自動分類"
+      },
+      "leaderboard": {
+        "title": "🏆 リーダーボード",
+        "description": "同じカテゴリで最も人気のあるスキルを発見"
+      },
+      "new_skills": {
+        "title": "🆕 新しいスキル - 優先ランキング",
+        "subtitle": "最近アップロードされたスキル、最初の14日間は優先ランキング",
+        "days_left": "優先期間残り",
+        "ranking_score": "ランキングスコア",
+        "no_new_skills": "現在新しいスキルはありません。最初にアップロードしましょう！"
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© 2025 FreeAgentSkills.com. データベース不要のAIスキルディレクトリプラットフォーム。"
+  },
+  "upload": {
+    "title": "AIスキルをアップロード",
+    "skill_name": "スキル名",
+    "skill_name_placeholder": "スキル名を入力",
+    "skill_description": "スキル説明",
+    "skill_description_placeholder": "スキルの機能を説明してください",
+    "version": "バージョン",
+    "version_placeholder": "1.0.0",
+    "upload_file": "ZIPファイルアップロード（最大50MB）",
+    "file_info": "完全なスキルコードを含むZIPファイルをアップロードしてください。ファイルにはREADME.md、config.json、メインプログラムファイルが含まれている必要があります",
+    "upload_button": "スキルをアップロード",
+    "uploading": "スキルをアップロードして検証中...",
+    "success": "アップロード成功！",
+    "skill_id": "スキルID",
+    "message": "スキルが正常にアップロードされました。レビュー待ちです",
+    "security_issues": "セキュリティスキャンで以下の問題が見つかりました",
+    "error": "アップロード失敗",
+    "details": "詳細",
+    "file_size_error": "ファイルサイズは50MBを超えることはできません",
+    "file_type_error": "ZIP形式ファイルのみ対応しています",
+    "upload_error": "ファイルアップロードに失敗しました"
+  },
+  "browse": {
+    "title": "AIスキルを閲覧",
+    "filter": {
+      "all_categories": "全カテゴリ",
+      "by_rating": "評価順",
+      "by_downloads": "ダウンロード数順",
+      "by_newest": "新しい順",
+      "by_name": "名前順",
+      "search_placeholder": "スキルを検索..."
+    },
+    "skills_found": "{{count}}個のスキルが見つかりました",
+    "no_skills": "条件に一致するスキルが見つかりませんでした",
+    "download_count": "ダウンロード",
+    "rating": "評価",
+    "security_score": "セキュリティスコア",
+    "upload_date": "アップロード日",
+    "view_details": "詳細を見る",
+    "download": "ダウンロード",
+    "standard_compliant": "✅ 標準準拠"
+  },
+  "skill": {
+    "title": "スキル詳細",
+    "not_found": "スキルが見つかりません",
+    "not_found_message": "申し訳ありませんが、お探しのスキルは存在しないか削除されました",
+    "back_to_list": "スキル一覧に戻る",
+    "author": "作成者",
+    "version": "バージョン",
+    "uploaded": "アップロード日",
+    "compliant": "✅ 標準準拠",
+    "not_compliant": "❌ 非準拠",
+    "security_score": "🔒 セキュリティスコア",
+    "status": "📋 ステータス",
+    "status_verified": "検証済み",
+    "status_pending": "保留中",
+    "status_rejected": "拒否",
+    "description": "スキル説明",
+    "category_tags": "カテゴリタグ",
+    "interaction": {
+      "title": "インタラクション",
+      "like": "♡ いいね",
+      "liked": "❤️ いいね済み",
+      "favorite": "☆ お気に入り",
+      "favorited": "⭐ お気に入り済み",
+      "share": "📤 共有",
+      "rating": "評価",
+      "rating_count": "件の評価"
+    },
+    "download": {
+      "title": "ダウンロード",
+      "button": "スキルパッケージをダウンロード",
+      "file_size": "KB",
+      "warning": "ダウンロード後は安全な環境で使用してください"
+    },
+    "files": {
+      "title": "ファイル一覧",
+      "unable_to_load": "ファイル一覧を読み込めません"
+    }
+  },
+  "search": {
+    "title": "AIスキル検索",
+    "placeholder": "スキル名、説明、タグを検索...",
+    "results_count": "\"{{query}}\"の検索結果：{{count}}件",
+    "no_results": "一致する結果が見つかりませんでした",
+    "enter_keyword": "検索キーワードを入力してください"
+  },
+  "admin": {
+    "title": "スキルレビュー管理",
+    "pending_skills": "保留中のスキル",
+    "no_pending": "レビュー待ちのスキルはありません",
+    "pending_count": "保留中のスキル数",
+    "approve": "承認",
+    "reject": "拒否",
+    "confirm_approve": "このスキルを承認してもよろしいですか？",
+    "confirm_reject": "このスキルを拒否してもよろしいですか？",
+    "approved": "スキル{{skill_id}}を承認しました",
+    "rejected": "スキル{{skill_id}}を拒否しました",
+    "security_scan_results": "セキュリティスキャン結果",
+    "validation_errors": "検証エラー",
+    "error": "検証失敗"
+  },
+  "rating": {
+    "success": "評価に成功しました！",
+    "operation_failed": "操作に失敗しました。後でもう一度お試しください",
+    "link_copied": "リンクをクリップボードにコピーしました！"
+  },
+  "comments": {
+    "title": "コメント",
+    "placeholder": "ここにコメントを書いてください...",
+    "submit": "コメントを送信",
+    "submitting": "送信中...",
+    "edit": "編集",
+    "delete": "削除",
+    "save": "保存",
+    "saving": "保存中...",
+    "cancel": "キャンセル",
+    "login_required": "コメントするにはログインが必要です",
+    "login_to_comment": "コメントするにはログイン",
+    "no_comments": "まだコメントがありません。最初にコメントしましょう！",
+    "load_more": "コメントをもっと読み込む",
+    "edited": "編集済み",
+    "confirm_delete": "このコメントを削除してもよろしいですか？",
+    "error": "エラーが発生しました。もう一度お試しください。",
+    "too_short": "コメントは5文字以上である必要があります",
+    "too_long": "コメントは1000文字以下である必要があります"
+  },
+  "profile": {
+    "title": "ユーザープロフィール",
+    "not_found": "ユーザーが見つかりません",
+    "not_found_message": "申し訳ありませんが、お探しのユーザーは存在しません",
+    "joined": "登録日",
+    "skills_uploaded": "アップロードしたスキル",
+    "total_downloads": "総ダウンロード数",
+    "total_likes": "総いいね数",
+    "points": "ポイント",
+    "skills": {
+      "title": "アップロードしたスキル",
+      "no_skills": "このユーザーはまだスキルをアップロードしていません"
+    },
+    "activity": {
+      "title": "最近のアクティビティ",
+      "no_activity": "最近のアクティビティはありません"
+    },
+    "badges": {
+      "title": "バッジ",
+      "early_adopter": "早期導入者",
+      "top_contributor": "トップ貢献者",
+      "verified_developer": "検証済み開発者"
+    }
+  },
+  "settings": {
+    "title": "アカウント設定",
+    "profile_settings": "プロフィール設定",
+    "basic_info": "基本情報",
+    "name": "名前",
+    "bio": "自己紹介",
+    "bio_placeholder": "自己紹介を書いてください...",
+    "avatar": "アバター",
+    "upload_avatar": "アバターアップロード",
+    "remove_avatar": "アバター削除",
+    "social_links": "ソーシャルリンク",
+    "website": "ウェブサイト",
+    "github": "GitHub",
+    "twitter": "Twitter",
+    "linkedin": "LinkedIn",
+    "tags": "タグ",
+    "tags_placeholder": "タグをカンマ区切りで入力",
+    "privacy": "プライバシー設定",
+    "show_email": "メールアドレスを表示",
+    "show_profile": "公開プロフィール",
+    "save": "変更を保存",
+    "saving": "保存中...",
+    "success": "設定を保存しました",
+    "error": "設定の保存に失敗しました"
+  },
+  "error": {
+    "code": "エラーコード",
+    "what_to_do": "対処法",
+    "retry": "再試行",
+    "go_home": "ホームへ",
+    "go_back": "戻る",
+    "technical_details": "技術詳細（管理者のみ）",
+    "file": "ファイル",
+    "line": "行",
+    "stack_trace": "スタックトレース",
+    "type": "エラー種類",
+    "context": "コンテキスト",
+    "need_help": "ヘルプが必要ですか？",
+    "check_status": "サービスステータスを確認",
+    "contact_support": "サポートに連絡",
+    "generic": {
+      "title": "問題が発生しました",
+      "message": "予期しないエラーが発生しました。もう一度お試しください。",
+      "suggestion": "問題が解決しない場合は、サポートにお問い合わせください。"
+    },
+    "ERR-001": {
+      "title": "無効な入力",
+      "message": "入力された情報が無効です。",
+      "suggestion": "入力内容を確認してもう一度お試しください。"
+    },
+    "ERR-002": {
+      "title": "ファイルが見つかりません",
+      "message": "要求されたファイルが見つかりませんでした。",
+      "suggestion": "ファイルパスを確認してもう一度お試しください。"
+    },
+    "ERR-003": {
+      "title": "データベースエラー",
+      "message": "リクエスト処理中にデータベースエラーが発生しました。",
+      "suggestion": "後でもう一度お試しください。問題が解決しない場合はサポートにお問い合わせください。"
+    },
+    "ERR-004": {
+      "title": "ネットワークエラー",
+      "message": "サーバーに接続できません。",
+      "suggestion": "インターネット接続を確認してもう一度お試しください。"
+    },
+    "ERR-005": {
+      "title": "認証失敗",
+      "message": "無効なユーザー名またはパスワードです。",
+      "suggestion": "認証情報を確認してもう一度お試しください。"
+    },
+    "ERR-006": {
+      "title": "アクセス拒否",
+      "message": "このリソースにアクセスする権限がありません。",
+      "suggestion": "エラーだと思われる場合は、管理者にお問い合わせください。"
+    },
+    "ERR-007": {
+      "title": "レート制限超過",
+      "message": "リクエストが多すぎます。しばらく待ってもう一度お試しください。",
+      "suggestion": "数分待ってからリクエストを再送信してください。"
+    },
+    "ERR-008": {
+      "title": "サービス利用不可",
+      "message": "サービスは一時的に利用できません。",
+      "suggestion": "後でもう一度お試しください。現在問題を修正中です。"
+    },
+    "ERR-009": {
+      "title": "無効な設定",
+      "message": "アプリケーションの設定が無効です。",
+      "suggestion": "システム管理者にお問い合わせください。"
+    },
+    "ERR-010": {
+      "title": "アップロード失敗",
+      "message": "エラーによりファイルアップロードに失敗しました。",
+      "suggestion": "ファイル形式とサイズを確認してもう一度お試しください。"
+    }
+  }
+}

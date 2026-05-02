@@ -1,0 +1,25 @@
+{
+  "name": "freeagentskills",
+  "version": "1.0.0",
+  "description": "A database-free PHP platform for discovering, sharing, and managing AI agent skills with built-in security validation and internationalization support.",
+  "main": "oauth_setup_guide.js",
+  "directories": {
+    "doc": "docs",
+    "example": "examples",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "start-server": "php -S localhost:8000 -t public public/router.php",
+    "e2e": "playwright test tests/homepage-walkthrough.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.57.0",
+    "playwright": "^1.57.0"
+  }
+}

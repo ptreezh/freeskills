@@ -1,0 +1,360 @@
+{
+  "app": {
+    "name": "FreeAgentSkills.com",
+    "slogan": "发现和分享AI代理技能",
+    "description": "一个免数据库的AI技能目录平台，让开发者可以安全地分享和获取高质量的AI技能包"
+  },
+  "navigation": {
+    "home": "首页",
+    "browse": "浏览技能",
+    "upload": "上传技能",
+    "search": "搜索",
+    "admin": "后台管理"
+  },
+  "home": {
+    "hero_title": "发现和分享AI代理技能",
+    "hero_description": "FreeAgentSkills.com 是一个免数据库的AI技能目录平台，让开发者可以安全地分享和获取高质量的AI技能包",
+    "browse_skills": "浏览技能",
+    "upload_skill": "上传技能",
+    "featured_skills": "热门技能",
+    "personalized_for_you": "为您推荐",
+    "trust_badge": {
+      "title": "🛡️ 为什么信任我们的技能？",
+      "subtitle": "每个技能都经过严格验证，让您可以放心使用",
+      "stats": {
+        "validated": "{{count}} 个技能已验证",
+        "compliant": "100% 符合 agentskills.io 标准",
+        "secure": "100% 通过安全验证",
+        "usable": "100% 可在 Claude Code 中使用"
+      },
+      "process": {
+        "title": "我们的 6 步验证流程",
+        "step1": {
+          "title": "📥 克隆仓库",
+          "description": "安全克隆并验证源代码"
+        },
+        "step2": {
+          "title": "✅ 标准合规检查",
+          "description": "验证 SKILL.md 和 agentskills.io 标准"
+        },
+        "step3": {
+          "title": "🔒 安全审计",
+          "description": "深度代码扫描，检测安全漏洞"
+        },
+        "step4": {
+          "title": "✔️ 功能完整性验证",
+          "description": "验证技能的完整性和可用性"
+        },
+        "step5": {
+          "title": "📊 质量评分",
+          "description": "根据严格标准对每个技能评分（0-100）"
+        },
+        "step6": {
+          "title": "🚀 发布上架",
+          "description": "只有评分≥70的技能才会发布"
+        }
+      },
+      "security": {
+        "title": "🔒 安全优先策略",
+        "subtitle": "我们在安全问题上绝不妥协",
+        "checks": [
+          "零容忍代码注入风险（eval、exec、system 等）",
+          "自动化漏洞扫描",
+          "人工安全审查特殊场景",
+          "持续监控已发布的技能"
+        ]
+      },
+      "quality": {
+        "title": "💎 质量重于数量",
+        "subtitle": "我们已拒绝 {{rejected}} 个低质量提交",
+        "metrics": [
+          "首次提交通过率仅 {{percentage}}%",
+          "平均质量分数：{{score}}/100",
+          "每个技能都经过人工审核",
+          "虚假安全感：我们不搞那一套"
+        ]
+      },
+      "cta": {
+        "title": "准备好使用安全、验证过的技能了吗？",
+        "browse": "浏览 {{count}}+ 已验证技能",
+        "learn_more": "了解我们的流程"
+      }
+    },
+    "features": {
+      "title": "平台特色",
+      "standard_validation": {
+        "title": "✅ 标准验证",
+        "description": "自动验证技能是否符合agentskills.io标准"
+      },
+      "security_scan": {
+        "title": "🔒 安全扫描",
+        "description": "深度扫描检测有害代码，确保安全使用"
+      },
+      "smart_classification": {
+        "title": "🏷️ 智能分类",
+        "description": "按学科、行业、职业等多维度自动分类"
+      },
+      "leaderboard": {
+        "title": "🏆 排行榜",
+        "description": "同类技能排行榜，发现最受欢迎的技能"
+      },
+      "new_skills": {
+        "title": "🆕 新技能 - 优先排名",
+        "subtitle": "最近上传的技能，前14天享有优先排名",
+        "days_left": "优先期剩余",
+        "ranking_score": "排名分数",
+        "no_new_skills": "目前没有新技能。成为第一个上传的人吧！"
+      }
+    }
+  },
+  "upload": {
+    "title": "上传您的AI技能",
+    "skill_name": "技能名称",
+    "skill_name_placeholder": "输入技能名称",
+    "skill_description": "技能描述",
+    "skill_description_placeholder": "描述您的技能功能",
+    "version": "版本",
+    "version_placeholder": "1.0.0",
+    "upload_file": "上传ZIP文件（最大50MB）",
+    "file_info": "请上传包含完整技能代码的ZIP文件。文件应包含：README.md、config.json和主程序文件",
+    "upload_button": "上传技能",
+    "uploading": "正在上传和验证技能...",
+    "success": "上传成功！",
+    "skill_id": "技能ID",
+    "message": "技能上传成功，正在审核中",
+    "security_issues": "安全扫描发现以下问题",
+    "error": "上传失败",
+    "details": "详情",
+    "file_size_error": "文件大小不能超过50MB",
+    "file_type_error": "只支持ZIP格式文件",
+    "upload_error": "文件上传失败"
+  },
+  "browse": {
+    "title": "浏览AI技能",
+    "filter": {
+      "all_categories": "所有分类",
+      "by_rating": "按评分",
+      "by_downloads": "按下载量",
+      "by_newest": "按最新",
+      "by_name": "按名称",
+      "search_placeholder": "搜索技能..."
+    },
+    "skills_found": "找到 {{count}} 个技能",
+    "no_skills": "没有找到符合条件的技能",
+    "download_count": "下载",
+    "rating": "评分",
+    "security_score": "安全评分",
+    "upload_date": "上传日期",
+    "view_details": "查看详情",
+    "download": "下载",
+    "standard_compliant": "✅ 标准合规"
+  },
+  "skill": {
+    "title": "技能详情",
+    "not_found": "技能未找到",
+    "not_found_message": "抱歉，您查找的技能不存在或已被移除",
+    "back_to_list": "返回技能列表",
+    "author": "作者",
+    "version": "版本",
+    "uploaded": "上传",
+    "compliant": "✅ 标准合规",
+    "not_compliant": "❌ 不符合标准",
+    "security_score": "🔒 安全评分",
+    "status": "📋 状态",
+    "status_verified": "已验证",
+    "status_pending": "待审核",
+    "status_rejected": "已拒绝",
+    "description": "技能描述",
+    "category_tags": "分类标签",
+    "interaction": {
+      "title": "互动功能",
+      "like": "♡ 点赞",
+      "liked": "❤️ 已点赞",
+      "favorite": "☆ 收藏",
+      "favorited": "⭐ 已收藏",
+      "share": "📤 分享",
+      "rating": "评分",
+      "rating_count": "评分"
+    },
+    "download": {
+      "title": "下载",
+      "button": "下载技能包",
+      "file_size": "KB",
+      "warning": "下载后请确保在安全环境中使用"
+    },
+    "files": {
+      "title": "文件列表",
+      "unable_to_load": "无法获取文件列表"
+    }
+  },
+  "search": {
+    "title": "搜索AI技能",
+    "placeholder": "搜索技能名称、描述或标签...",
+    "results_count": "找到 {{count}} 个结果（搜索"{{query}}"）",
+    "no_results": "没有找到匹配的结果",
+    "enter_keyword": "请输入搜索关键词"
+  },
+  "admin": {
+    "title": "技能审核管理",
+    "pending_skills": "待审核技能",
+    "no_pending": "没有待审核的技能",
+    "pending_count": "待审核技能数量",
+    "approve": "批准",
+    "reject": "拒绝",
+    "confirm_approve": "确定批准此技能？",
+    "confirm_reject": "确定拒绝此技能？",
+    "approved": "技能 {{skill_id}} 已批准",
+    "rejected": "技能 {{skill_id}} 已拒绝",
+    "security_scan_results": "安全扫描结果",
+    "validation_errors": "验证错误",
+    "error": "验证失败"
+  },
+  "rating": {
+    "success": "评分成功！",
+    "operation_failed": "操作失败，请稍后重试",
+    "link_copied": "链接已复制到剪贴板！"
+  },
+  "footer": {
+    "copyright": "© 2025 FreeAgentSkills.com. 免数据库AI技能目录平台."
+  },
+  "comments": {
+    "title": "评论",
+    "placeholder": "在此写下您的评论...",
+    "submit": "提交评论",
+    "submitting": "提交中...",
+    "edit": "编辑",
+    "delete": "删除",
+    "save": "保存",
+    "saving": "保存中...",
+    "cancel": "取消",
+    "login_required": "您需要登录才能评论",
+    "login_to_comment": "登录后评论",
+    "no_comments": "暂无评论，快来发表第一条评论吧！",
+    "load_more": "加载更多评论",
+    "edited": "已编辑",
+    "confirm_delete": "确定要删除这条评论吗？",
+    "error": "发生错误，请重试",
+    "too_short": "评论至少需要5个字符",
+    "too_long": "评论不能超过1000个字符"
+  },
+  "profile": {
+    "title": "个人主页",
+    "not_found": "用户未找到",
+    "not_found_message": "抱歉，您查找的用户不存在",
+    "joined": "加入时间",
+    "skills_uploaded": "已上传技能",
+    "total_downloads": "总下载量",
+    "total_likes": "获赞数",
+    "points": "积分",
+    "skills": {
+      "title": "上传的技能",
+      "no_skills": "该用户还没有上传任何技能"
+    },
+    "activity": {
+      "title": "最近活动",
+      "no_activity": "暂无活动记录"
+    },
+    "badges": {
+      "title": "徽章",
+      "early_adopter": "早期采用者",
+      "top_contributor": "顶级贡献者",
+      "verified_developer": "认证开发者"
+    }
+  },
+  "settings": {
+    "title": "账户设置",
+    "profile_settings": "个人资料设置",
+    "basic_info": "基本信息",
+    "name": "姓名",
+    "bio": "个人简介",
+    "bio_placeholder": "介绍一下你自己...",
+    "avatar": "头像",
+    "upload_avatar": "上传头像",
+    "remove_avatar": "移除头像",
+    "social_links": "社交账号",
+    "website": "个人网站",
+    "github": "GitHub",
+    "twitter": "Twitter",
+    "linkedin": "LinkedIn",
+    "tags": "个人标签",
+    "tags_placeholder": "输入标签，按回车添加",
+    "privacy": "隐私设置",
+    "show_email": "显示邮箱",
+    "show_profile": "公开个人资料",
+    "save": "保存更改",
+    "saving": "保存中...",
+    "success": "设置已保存",
+    "error": "保存失败，请重试"
+  },
+  "error": {
+    "code": "错误代码",
+    "what_to_do": "您可以做什么",
+    "retry": "重试",
+    "go_home": "返回首页",
+    "go_back": "返回上一页",
+    "technical_details": "技术详情（仅管理员可见）",
+    "file": "文件",
+    "line": "行号",
+    "stack_trace": "堆栈跟踪",
+    "type": "错误类型",
+    "context": "上下文",
+    "need_help": "需要帮助？",
+    "check_status": "检查服务状态",
+    "contact_support": "联系支持",
+    "generic": {
+      "title": "出了点问题",
+      "message": "发生了意外错误。请重试。",
+      "suggestion": "如果问题持续存在，请联系支持。"
+    },
+    "ERR-001": {
+      "title": "输入无效",
+      "message": "您提供的信息无效。",
+      "suggestion": "请检查您的输入并重试。"
+    },
+    "ERR-002": {
+      "title": "文件未找到",
+      "message": "无法找到请求的文件。",
+      "suggestion": "请验证文件路径并重试。"
+    },
+    "ERR-003": {
+      "title": "数据库错误",
+      "message": "处理请求时发生数据库错误。",
+      "suggestion": "请稍后重试。如果问题持续，请联系支持。"
+    },
+    "ERR-004": {
+      "title": "网络错误",
+      "message": "无法连接到服务器。",
+      "suggestion": "请检查您的网络连接并重试。"
+    },
+    "ERR-005": {
+      "title": "认证失败",
+      "message": "用户名或密码无效。",
+      "suggestion": "请检查您的凭据并重试。"
+    },
+    "ERR-006": {
+      "title": "权限被拒绝",
+      "message": "您没有权限访问此资源。",
+      "suggestion": "如果您认为这是错误，请联系管理员。"
+    },
+    "ERR-007": {
+      "title": "超过速率限制",
+      "message": "您的请求过于频繁。请稍后再试。",
+      "suggestion": "请等待几分钟后再次请求。"
+    },
+    "ERR-008": {
+      "title": "服务不可用",
+      "message": "服务暂时不可用。",
+      "suggestion": "请稍后重试。我们正在修复此问题。"
+    },
+    "ERR-009": {
+      "title": "配置无效",
+      "message": "应用程序配置无效。",
+      "suggestion": "请联系系统管理员。"
+    },
+    "ERR-010": {
+      "title": "上传失败",
+      "message": "由于错误导致文件上传失败。",
+      "suggestion": "请检查文件格式和大小，然后重试。"
+    }
+  }
+}
